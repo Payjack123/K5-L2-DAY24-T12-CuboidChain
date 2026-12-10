@@ -32,7 +32,7 @@
 | Vai phụ trách | Thành viên | Sản phẩm chính |
 | --- | --- | --- |
 | Script & đánh giá luật | `quangts2531` | `ket-qua/checks.py`, `ket-qua/script_report.md` |
-| Điều phối & nộp bài | `rifujin123` | `TEAM.md`, `ket-qua/session.md`, `schedule.csv`, `schedule_r2.csv` |
+| Điều phối fork & hồ sơ nhóm; mỗi thành viên tự nộp URL LMS | `rifujin123` | `TEAM.md`, `ket-qua/session.md`, `schedule.csv`, `schedule_r2.csv` |
 | Guideline & mã lỗi | `Derr` | `ket-qua/guideline_v0.md`, `ket-qua/cr_form.csv`, `ket-qua/guideline_v1.md` |
 | Audit, snapshot & báo cáo thành viên | `viewer1102` | `ket-qua/audit_log_r1.csv`, `audit_log_r2.csv`, `member_report_v0.md`, `member_report_v1.md` |
 | QC 5, Gold & trình bày | `PDManh23` | `ket-qua/qc5.csv`, `qc5-frames.csv`, `decision.md`, `gold_report.md`, `present.pdf` |

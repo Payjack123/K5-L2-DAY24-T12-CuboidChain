@@ -19,6 +19,6 @@ Dùng bí danh hoặc mã vai. Điền lịch theo từng vòng. T là tác gi�
 | Gom audit và snapshot | viewer1102 |
 | Sprint script | quangts2531 |
 | Nghiệm thu QC 5 và trình bày | PDManh23 |
-| Điều phối và nộp bài | rifujin123 |
+| Điều phối fork và hồ sơ nhóm; từng thành viên tự nộp URL LMS | rifujin123 |
 
 Mỗi người ghi một việc đã làm và một thay đổi sẽ thử ở vòng 2. Đưa phần tự đánh giá và số liệu vào báo cáo riêng của nhóm (`member_report_v0.md`, `member_report_v1.md`).
