@@ -43,12 +43,11 @@ Task có đủ năm lớp `Car`, `Truck`, `Bus`, `Cyclist`, `Pedestrian`. Pre-la
 
 ### Lấy hồ sơ qua Git
 
-Bộ bàn giao L5 nằm trên nhánh `2A202603079` của fork nhóm. Người kiểm lấy bản mới bằng:
+Bộ bàn giao L5 nằm trên nhánh `2A202603079` của [fork tác giả Payjack123](https://github.com/Payjack123/K5-L2-DAY24-T12-CuboidChain/tree/2A202603079), dùng để mở PR về fork nhóm `rifujin123`. Người kiểm có thể xem trên GitHub hoặc lấy bản này bằng:
 
 ```powershell
-git fetch origin
-git switch 2A202603079
-git pull --ff-only
+git fetch https://github.com/Payjack123/K5-L2-DAY24-T12-CuboidChain.git 2A202603079
+git switch -c review-L5-PDManh23 FETCH_HEAD
 ```
 
 Đọc `T-report.md`, `changes_T.csv`, `pending_T.csv` và đối chiếu `ket-qua/snapshots/r1_L5_T.csv` (84 hộp). Các tệp này là hồ sơ bàn giao; dữ liệu LiDAR và camera vẫn nằm trên máy tác giả. Theo [RULES.md](../../RULES.md), K1/K2 kiểm trên CVAT của máy tác giả. Địa chỉ `localhost` trên máy người khác trỏ đến máy người đó; push Git không chuyển task CVAT sang máy khác.

@@ -54,4 +54,5 @@
 - Đã kiểm tra task 39 đúng sáu frame, mỗi frame có bảy camera, đủ năm lớp cuboid và 93 hộp khớp dự đoán mới.
 - Snapshot r0 mới lưu riêng ở `ket-qua/l5-moi-20261210/r0_L5.csv`; giữ lại bộ cũ để truy vết. Đã lưu bản T có trợ lý AI hỗ trợ vào task 39: sửa 40 hộp, bỏ 14, thêm 5, còn 84 hộp. Đã xuất `ket-qua/l5-moi-20261210/r1_L5_T.csv` và cập nhật `ket-qua/snapshots/r1_L5_T.csv` sau khi sao lưu bản T trước.
 - Bàn giao K1: [báo cáo T](l5-moi-20261210/T-report.md), `changes_T.csv`, `pending_T.csv`, `flags_T.csv` và `flags_T_notes.csv` trong cùng thư mục. Còn 8 nhóm ca chờ phân xử; chưa có xác nhận K1/K2 cho phiên mới.
+- Nhánh bàn giao Git: [`Payjack123/K5-L2-DAY24-T12-CuboidChain:2A202603079`](https://github.com/Payjack123/K5-L2-DAY24-T12-CuboidChain/tree/2A202603079), mở PR về fork nhóm `rifujin123`. Cách lấy nhánh ghi trong README của phiên L5 mới.
 - Các snapshot K1/K2, audit và kết quả QC cũ chưa áp dụng cho task 39. Cần thực hiện lại các lượt kiểm và nghiệm thu trước khi kết luận Release cho bộ lô có L5 mới.
