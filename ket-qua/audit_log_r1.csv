@@ -47,22 +47,26 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 1,L2,s05f41,4746,Bus,rifujin123,viewer1102,2,E3,chinh,co,T,"[R-T12-05] K1 chỉnh chiều rộng w từ 2.6500 lên 3.3592 m (+26.76%), vượt ngưỡng 15%."
 1,L2,s05f41,4746,Bus,rifujin123,viewer1102,2,E7,chinh,co,T,"[R-T12-06] Tâm hộp dịch chuyển 0.362 m từ T sang K1 (>0.30 m); đã được chỉnh trong lượt kiểm."
 1,L2,s05f41,4747,Truck,rifujin123,viewer1102,2,E4,chinh,co,T,"[R-T12-05] Lớp được đổi từ Truck sang Car trong lượt kiểm (ID K1=7630)."
-1,L3,s01f15,4591,Car,Derr,viewer1102,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường -0.35 m ở Side view -> hạ/nâng về z_đáy=-1.88 m
-1,L3,s01f51,4604,Pedestrian,Derr,viewer1102,2,E3,chinh,co,T,[R-T12-05] Pedestrian dài 1.16 m vượt Bảng 4.3 (±15%) -> thu về 0.78 m (cam03)
-1,L3,s01f51,4605,Cyclist,Derr,viewer1102,2,E8,nhe,co,T,[R-T12-01] vật bị che khuất 42% trên camera nhưng occluded=0 -> bật 1
-1,L3,s01f51,4607,Car,Derr,viewer1102,2,E1,nang,co,PL,[R-T12-03] sedan đen ngược đầu 180° so với đèn hậu đỏ trên cam03
-1,L3,s01f51,4611,Car,Derr,viewer1102,2,E8,nhe,co,T,[R-T12-01] vật bị che khuất 54% trên camera nhưng occluded=0 -> bật 1
-1,L3,s02f00,4612,Car,Derr,viewer1102,2,E6,chinh,co,PL,"[R-T12-02] hộp ma trên bụi cây xanh (313 điểm thấp, cam05)"
-1,L3,s02f52,4621,Car,Derr,viewer1102,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.38 m ở Side view -> hạ/nâng về z_đáy=-2.14 m
-1,L3,s02f52,4629,Car,Derr,viewer1102,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường -0.41 m ở Side view -> hạ/nâng về z_đáy=-1.75 m
-1,L3,s03f27,4634,Car,Derr,viewer1102,2,E7,chinh,co,T,"[R-T12-06] lệch tâm cụm điểm LiDAR (du=+0.01 m, dv=-0.45 m) ở Top view"
-1,L3,s04f50,4638,Car,Derr,viewer1102,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.42 m ở Side view -> hạ/nâng về z_đáy=-1.73 m
-1,L3,s01f15,4593,Car,Derr,PDManh23,3,E7,chinh,co,T,"[R-T12-06] lệch tâm cụm điểm LiDAR (du=+0.65 m, dv=+0.11 m, K1 bỏ lọt)"
-1,L3,s02f52,4620,Car,Derr,PDManh23,3,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.41 m ở Side view (K1 bỏ lọt)
-1,L3,s02f52,4624,Car,Derr,PDManh23,3,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.31 m ở Side view (K1 bỏ lọt)
-1,L3,s02f52,4626,Car,Derr,PDManh23,3,E6,chinh,co,PL,[R-T12-02] hộp ma trên thân cây và bồn hoa (cam09)
-1,L3,s03f27,4635,Car,Derr,PDManh23,3,E7,chinh,co,T,"[R-T12-06] lệch tâm cụm điểm LiDAR (du=+0.19 m, dv=+0.45 m, K1 bỏ lọt)"
-1,L3,s03f27,4636,Pedestrian,Derr,PDManh23,3,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.44 m ở Side view (K1 bỏ lọt)
+1,L3,s01f15,4839,Car,Derr,viewer1102,2,E8,nhe,co,T,"[R-T12-01] Cờ occluded đổi từ 1 ở T sang 0 ở K1 theo kết quả kiểm (ID K1=7646)."
+1,L3,s01f15,4892,Bus,Derr,viewer1102,2,E3,chinh,co,T,"[R-T12-05] K1 điều chỉnh w giảm 22.36% và h giảm 15.27% so với T (ID K1=7649)."
+1,L3,s01f51,,Cyclist,Derr,viewer1102,2,E5,nang,co,T,"[R-T12-02] K1 bổ sung hộp ID=7688 ở khoảng cách tâm 10.22 m; T bị thiếu đối tượng này."
+1,L3,s01f51,,Pedestrian,Derr,viewer1102,2,E5,nang,co,T,"[R-T12-02] K1 bổ sung hộp ID=7689 ở khoảng cách tâm 11.67 m; T bị thiếu đối tượng này."
+1,L3,s01f51,,Pedestrian,Derr,viewer1102,2,E5,chinh,co,T,"[R-T12-02] K1 bổ sung hộp ID=7690 ở khoảng cách tâm 32.64 m; T bị thiếu đối tượng này."
+1,L3,s01f51,,Pedestrian,Derr,viewer1102,2,E5,chinh,co,T,"[R-T12-02] K1 bổ sung hộp ID=7691 ở khoảng cách tâm 34.18 m; T bị thiếu đối tượng này."
+1,L3,s01f51,4858,Car,Derr,viewer1102,2,E3,chinh,co,T,"[R-T12-05] K1 điều chỉnh l tăng 25.64%, w tăng 20.01%, h tăng 36.17% so với T (ID K1=7662)."
+1,L3,s01f51,4858,Car,Derr,viewer1102,2,E7,chinh,co,T,"[R-T12-06] Tâm hộp dịch chuyển 0.562 m từ T sang K1 (>0.30 m; ID K1=7662)."
+1,L3,s02f00,,Bus,Derr,viewer1102,2,E5,nang,co,T,"[R-T12-02] K1 bổ sung hộp ID=7669 ở khoảng cách tâm 9.25 m; T bị thiếu đối tượng này."
+1,L3,s02f00,,Car,Derr,viewer1102,2,E5,nang,co,T,"[R-T12-02] K1 bổ sung hộp ID=7692 ở khoảng cách tâm 16.68 m; T bị thiếu đối tượng này."
+1,L3,s02f00,4866,Bus,Derr,viewer1102,2,E6,chinh,co,T,"[R-T12-02] Hộp T ID=4866 bị xóa ở K1 theo kết quả kiểm."
+1,L3,s02f52,4872,Car,Derr,viewer1102,2,E3,chinh,co,T,"[R-T12-05] K1 điều chỉnh chiều dài l tăng 33.56% so với T (ID K1=7675)."
+1,L3,s02f52,4872,Car,Derr,viewer1102,2,E7,chinh,co,T,"[R-T12-06] Tâm hộp dịch chuyển 0.616 m từ T sang K1 (>0.30 m; ID K1=7675)."
+1,L3,s02f52,4877,Car,Derr,viewer1102,2,E1,nang,co,T,"[R-T12-03] Góc yaw thay đổi 178.92° từ T sang K1 (>90°; ID K1=7693)."
+1,L3,s02f52,4878,Car,Derr,viewer1102,2,E6,chinh,co,T,"[R-T12-02] Hộp T ID=4878 bị xóa ở K1 theo kết quả kiểm."
+1,L3,s03f27,,Bus,Derr,viewer1102,2,E5,chinh,co,T,"[R-T12-02] K1 bổ sung hộp ID=7681 ở khoảng cách tâm 36.36 m; T bị thiếu đối tượng này."
+1,L3,s03f27,4893,Bus,Derr,viewer1102,2,E6,chinh,co,T,"[R-T12-02] Hộp T ID=4893 bị xóa ở K1 theo kết quả kiểm."
+1,L3,s04f50,,Cyclist,Derr,viewer1102,2,E5,nang,co,T,"[R-T12-02] K1 bổ sung hộp ID=7694 ở khoảng cách tâm 21.77 m; T bị thiếu đối tượng này."
+1,L3,s04f50,,Cyclist,Derr,viewer1102,2,E5,nang,co,T,"[R-T12-02] K1 bổ sung hộp ID=7695 ở khoảng cách tâm 14.05 m; T bị thiếu đối tượng này."
+1,L3,s04f50,,Cyclist,Derr,viewer1102,2,E5,nang,co,T,"[R-T12-02] K1 bổ sung hộp ID=7696 ở khoảng cách tâm 23.77 m; T bị thiếu đối tượng này."
 1,L4,s02f37,4665,Car,viewer1102,PDManh23,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.31 m ở Side view -> hạ/nâng về z_đáy=-1.87 m
 1,L4,s02f37,4666,Car,viewer1102,PDManh23,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.35 m ở Side view -> hạ/nâng về z_đáy=-1.75 m
 1,L4,s02f37,4666,Car,viewer1102,PDManh23,2,E7,chinh,co,T,"[R-T12-06] lệch tâm cụm điểm LiDAR (du=+0.65 m, dv=+0.18 m) ở Top view"
