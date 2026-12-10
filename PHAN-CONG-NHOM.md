@@ -12,7 +12,19 @@ Phân công ngẫu nhiên. **rifujin123** là người yêu cầu lập bảng. 
 | L4 | viewer1102 | PDManh23 → quangts2531 | quangts2531 → PDManh23 | Audit, snapshot và báo cáo thành viên |
 | L5 | PDManh23 | quangts2531 → rifujin123 | rifujin123 → quangts2531 | QC 5 và trình bày |
 
-Mỗi phần có 6 frame do Coach giao. T là tác giả; K1 và K2 là hai người kiểm khác tác giả. Vòng 2 giữ tác giả và frame, đảo thứ tự hai người kiểm. Các vai đầu mối chịu trách nhiệm theo dõi và tổng hợp; cả nhóm cùng thực hiện và cung cấp dữ liệu.
+Mỗi phần có 6 frame. T là tác giả; K1 và K2 là hai người kiểm khác tác giả. Vòng 2 giữ tác giả và frame, đảo thứ tự hai người kiểm. Các vai đầu mối chịu trách nhiệm theo dõi và tổng hợp; cả nhóm cùng thực hiện và cung cấp dữ liệu.
+
+## Phân chia 30 frame
+
+Seed chung: **24122026**. Nhóm tự chọn 30 frame từ Data-VF để thực hành, mỗi người 6 frame. Nếu Coach cung cấp danh sách chính thức, cần đối chiếu và cập nhật trước khi nộp. SHA-256 danh sách theo thứ tự phân chia: `0cd32b2f933603c3305ac10254b171635352ff1623f4e0da2c245c4b7da34eb4`.
+
+| Phần | Tác giả | 6 frame |
+|---|---|---|
+| L1 | quangts2531 | `s05f23`, `s03f22`, `s04f53`, `s03f52`, `s01f38`, `s04f28` |
+| L2 | rifujin123 | `s01f02`, `s04f24`, `s01f27`, `s01f58`, `s03f11`, `s05f42` |
+| L3 | Derr | `s02f32`, `s02f22`, `s05f12`, `s01f33`, `s03f12`, `s04f03` |
+| L4 | viewer1102 | `s05f08`, `s04f43`, `s04f17`, `s03f34`, `s02f42`, `s02f18` |
+| L5 | PDManh23 | `s02f46`, `s05f01`, `s03f57`, `s05f27`, `s01f42`, `s02f13` |
 
 ## Checklist chung cho từng thành viên
 
