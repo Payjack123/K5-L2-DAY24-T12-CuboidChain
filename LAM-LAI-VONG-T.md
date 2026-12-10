@@ -4,10 +4,10 @@ Mục tiêu: mỗi tác giả kiểm tra lại **6 frame phần mình**, xóa cu
 
 ## Phân công
 
-| Phần | Tác giả sửa vòng T | Frame | K1 → K2 vòng 1 |
+| Phần | Tác giả sửa vòng T | Frame | K1 → K2 |
 |---|---|---|---|
 | L1 | quangts2531 | `s03f54 s05f01 s01f08 s02f55 s04f16 s04f58` | rifujin123 → Derr |
-| L2 | rifujin123 | `s03f44 s02f35 s01f12 s04f43 s05f37 s05f41` | Derr → viewer1102 |
+| L2 | rifujin123 | `s03f44 s02f35 s01f12 s04f43 s05f37 s05f41` | viewer1102 → Derr |
 | L3 | Derr | `s02f00 s04f50 s03f27 s02f52 s01f15 s01f51` | viewer1102 → PDManh23 |
 | L4 | viewer1102 | `s05f29 s04f36 s03f08 s02f25 s02f37 s05f07` | PDManh23 → quangts2531 |
 | L5 | PDManh23 | `s02f36 s01f28 s03f14 s01f25 s04f06 s05f22` | quangts2531 → rifujin123 |
