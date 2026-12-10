@@ -47,6 +47,47 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 1,L2,s05f41,4746,Bus,rifujin123,viewer1102,2,E3,chinh,co,T,"[R-T12-05] K1 chỉnh chiều rộng w từ 2.6500 lên 3.3592 m (+26.76%), vượt ngưỡng 15%."
 1,L2,s05f41,4746,Bus,rifujin123,viewer1102,2,E7,chinh,co,T,"[R-T12-06] Tâm hộp dịch chuyển 0.362 m từ T sang K1 (>0.30 m); đã được chỉnh trong lượt kiểm."
 1,L2,s05f41,4747,Truck,rifujin123,viewer1102,2,E4,chinh,co,T,"[R-T12-05] Lớp được đổi từ Truck sang Car trong lượt kiểm (ID K1=7630)."
+1,L2,s01f12,7584,Car,rifujin123,Derr,3,E8,nhe,co,T,[R-T12-01] xe trắng bị che >70% sau hàng cây đỏ trên cam05/cam09 nhưng occluded=0 (K1 bỏ lọt) -> bật 1
+1,L2,s01f12,7586,Car,rifujin123,Derr,3,E8,nhe,co,K1,[R-T12-01] xe bị che phía sau #7585 trên cam09; bản T có occluded=1 nhưng K1 xuất về 0 -> bật lại 1
+1,L2,s01f12,7587,Car,rifujin123,Derr,3,E8,nhe,co,K1,[R-T12-01] xe bị che sau hàng cây đỏ trên cam05/cam09; bản T có occluded=1 nhưng K1 xuất về 0 -> bật lại 1
+1,L2,s01f12,7588,Car,rifujin123,Derr,3,E8,nhe,co,K1,[R-T12-01] xe bị che phía sau #7585/#7586 trên cam09; bản T có occluded=1 nhưng K1 xuất về 0 -> bật lại 1
+1,L2,s01f12,7590,Car,rifujin123,Derr,3,E8,nhe,co,T,[R-T12-01] xe bị che >50% sau hàng cây đỏ trên cam05/cam09 nhưng occluded=0 (K1 bỏ lọt) -> bật 1
+1,L2,s01f12,7633,Truck,rifujin123,Derr,3,E4,chinh,co,K1,"[R-T12-05] xe buýt thành phố trắng-đỏ (l>=10 m, h>=3 m trên cam01/cam03) bị K1 gắn nhầm Truck -> đổi Bus"
+1,L2,s01f12,7633,Truck,rifujin123,Derr,3,E3,chinh,co,K1,[R-T12-05] kích thước K1 dựng 11.98x3.15x3.25 m dính cờ R_SIZE và thừa đầu xe buýt -> thu về 10.80x2.60x3.22 m khớp 591 điểm LiDAR
+1,L2,s01f12,,Pedestrian,rifujin123,Derr,3,E5,nang,co,T,"[R-T12-02] bổ sung người đi bộ đứng trước trạm xe buýt cách 7.6 m (462 điểm LiDAR, cam07/cam08, K1 bỏ lọt) -> ID mới 7643"
+1,L2,s02f35,7593,Car,rifujin123,Derr,3,E3,chinh,co,T,"[R-T12-05] h=1.49 m cắt mất 0.42 m nóc SUV đen (463 điểm trên nóc ở Side view, >15%, K1 bỏ lọt) -> nới h=1.82 m, z=-1.06 m"
+1,L2,s02f35,7599,Car,rifujin123,Derr,3,E8,nhe,co,K1,[R-T12-01] xe bị che phía sau #7596 và lan can trên cam03; bản T có occluded=1 nhưng K1 xuất về 0 -> bật lại 1
+1,L2,s02f35,7634,Car,rifujin123,Derr,3,E3,chinh,co,K1,"[R-T12-05] hộp K1 mới dựng h=1.63 m cắt mất 0.49 m nóc xe MPV bạc (37 điểm trên nóc ở Side view, >15%) -> nâng h=1.88 m, z=-0.78 m"
+1,L2,s02f35,,Pedestrian,rifujin123,Derr,3,E5,nang,co,T,"[R-T12-02] bổ sung người đứng áo đen trên vỉa hè phải cách 27.5 m (34 điểm LiDAR, z_max=+0.12 m, cam03, K1 bỏ lọt) -> ID mới 7644"
+1,L2,s03f44,7602,Car,rifujin123,Derr,3,E8,nhe,co,K1,[R-T12-01] xe bị che ~40% phía sau #7603/#7600 trên cam03; bản T có occluded=1 nhưng K1 xuất về 0 -> bật lại 1
+1,L2,s03f44,7636,Cyclist,rifujin123,Derr,3,E2,chinh,co,K1,"[R-T12-04] cờ R_DAY: đáy hộp K1 dựng ở -1.37 m hở +0.37 m (>0.30 m) so với mặt đường -1.74 m -> hạ đáy về -1.72 m (h=1.58 m, z=-0.93 m)"
+1,L2,s03f44,7636,Cyclist,rifujin123,Derr,3,E8,nhe,co,K1,[R-T12-01] người đi xe tay ga trắng bị che ~30% thân dưới sau lan can trên cam08/cam09 nhưng K1 để occluded=0 -> bật 1
+1,L2,s03f44,,Car,rifujin123,Derr,3,E5,nang,co,T,"[R-T12-02] bổ sung ô tô dừng ngay trước Mercedes #7603 cách 18.1 m (40 điểm nóc/gương LiDAR, occluded=1, cam03, K1 bỏ lọt) -> ID mới 7645"
+1,L2,s04f43,7606,Car,rifujin123,Derr,3,E8,nhe,co,K1,[R-T12-01] xe bị che ~35% phía sau sedan đỏ #7605 trên cam03; bản T có occluded=1 nhưng K1 xuất về 0 -> bật lại 1
+1,L2,s04f43,7608,Car,rifujin123,Derr,3,E3,chinh,co,T,"[R-T12-05] h=1.47 m cắt mất 0.21 m nóc BMW X3 (661 điểm trên nóc ở Side view, +15.3%, K1 bỏ lọt) -> nới h=1.70 m, z=-1.01 m"
+1,L2,s04f43,7611,Car,rifujin123,Derr,3,E8,nhe,co,K1,[R-T12-01] xe bị che ~50% phía sau #7606 trên cam03; bản T có occluded=1 nhưng K1 xuất về 0 -> bật lại 1
+1,L2,s04f43,7637,Cyclist,rifujin123,Derr,3,E8,nhe,co,K1,[R-T12-01] người lái xe máy bị che >50% thân dưới sau sedan đỏ #7605 trên cam03 nhưng K1 để occluded=0 -> bật 1
+1,L2,s05f37,7613,Car,rifujin123,Derr,3,E3,chinh,co,T,"[R-T12-05] h=1.36 m (<1.40 m) cắt mất 0.25 m nóc xe sau hàng cây (71 điểm trên nóc, 15.5%, K1 bỏ lọt) -> nới h=1.63 m, z=-1.455 m"
+1,L2,s05f37,7613,Car,rifujin123,Derr,3,E8,nhe,co,T,[R-T12-01] xe bị che >90% sau hàng cây xanh trên cam06 nhưng occluded=0 (K1 bỏ lọt) -> bật 1
+1,L2,s05f37,7616,Car,rifujin123,Derr,3,E8,nhe,co,T,[R-T12-01] xe bị che ~50% thân dưới sau hàng cây trên cam09 nhưng occluded=0 (K1 bỏ lọt) -> bật 1
+1,L2,s05f37,7617,Car,rifujin123,Derr,3,E8,nhe,co,T,[R-T12-01] xe bị che >50% sau hàng cây trên cam09 nhưng occluded=0 (K1 bỏ lọt) -> bật 1
+1,L2,s05f37,7618,Car,rifujin123,Derr,3,E8,nhe,co,T,[R-T12-01] xe bị che ~79% sau thân cây và hàng cây đỏ trên cam03/cam06 nhưng occluded=0 (K1 bỏ lọt) -> bật 1
+1,L2,s05f37,7619,Car,rifujin123,Derr,3,E8,nhe,co,K1,[R-T12-01] xe bị che sau hàng cây trên cam05/cam09; bản T có occluded=1 nhưng K1 xuất về 0 -> bật lại 1
+1,L2,s05f37,7620,Truck,rifujin123,Derr,3,E8,nhe,co,K1,[R-T12-01] xe tải vệ sinh bị che >40% sau hàng cây và thân cây trên cam05; bản T có occluded=1 nhưng K1 xuất về 0 -> bật lại 1
+1,L2,s05f37,7638,Bus,rifujin123,Derr,3,E4,chinh,co,K1,"[R-T12-05] xe van chở hàng xanh dương làn giữa (l=4.85 m, h=2.24 m trên cam01/cam03) bị K1 gắn nhầm Bus -> đổi Truck"
+1,L2,s05f37,7638,Bus,rifujin123,Derr,3,E3,chinh,co,K1,[R-T12-05] kích thước K1 dựng 6.31x2.36x2.36 m dính cờ R_SIZE và thừa >15% so với van thật -> thu về 4.85x1.98x2.24 m khớp 202 điểm LiDAR
+1,L2,s05f41,7622,Car,rifujin123,Derr,3,E3,chinh,co,T,"[R-T12-05] h=1.36 m (<1.40 m) cắt mất 0.24 m nóc taxi cạnh xe ego (900 điểm trên nóc, 15.3%, K1 bỏ lọt) -> nới h=1.65 m, z=-0.945 m"
+1,L2,s05f41,7626,Car,rifujin123,Derr,3,E8,nhe,co,K1,[R-T12-01] xe bị che phía sau xe máy và cọc giao thông trên cam07; bản T có occluded=1 nhưng K1 xuất về 0 -> bật lại 1
+1,L2,s05f41,7627,Car,rifujin123,Derr,3,E8,nhe,co,K1,[R-T12-01] xe bị che >70% phía sau #7624/#7630 trên cam03; bản T có occluded=1 nhưng K1 xuất về 0 -> bật lại 1
+1,L2,s05f41,7628,Bus,rifujin123,Derr,3,E4,chinh,co,K1,[R-T12-05] K1 đổi sai van chở hàng IVECO xanh (cam03) từ Truck sang Bus -> khôi phục Truck
+1,L2,s05f41,7628,Bus,rifujin123,Derr,3,E3,chinh,co,K1,"[R-T12-05] cờ R_SIZE: K1 kéo dài van IVECO lên l=6.33 m (+21.8%, thừa 2.3 m trống trước mũi ở Side view) -> khôi phục 5.20x2.10x2.45 m"
+1,L2,s05f41,7628,Bus,rifujin123,Derr,3,E7,chinh,co,K1,"[R-T12-06] K1 dịch tâm van IVECO lệch 0.57 m về phía trước cụm điểm LiDAR -> căn lại (-2.6054, -21.4516, -0.5710)"
+1,L2,s05f41,7629,Bus,rifujin123,Derr,3,E3,chinh,co,K1,"[R-T12-05] K1 kéo rộng xe buýt vàng w=3.36 m (+26.8%, vượt khung Bus Bảng 4.3 3.10 m, thừa 0.7 m trống) và l=11.88 m -> thu về 11.00x2.68x3.18 m"
+1,L2,s05f41,7629,Bus,rifujin123,Derr,3,E7,chinh,co,K1,"[R-T12-06] K1 dịch tâm xe buýt lệch 0.67 m so với tâm 11431 điểm LiDAR -> căn lại (3.0850, 4.9100, -0.1500)"
+1,L2,s05f41,7630,Car,rifujin123,Derr,3,E4,chinh,co,K1,"[R-T12-05] K1 đổi sai van chở hàng trắng (h=2.30 m > 2.10 m, cam03) từ Truck sang Car -> khôi phục Truck"
+1,L2,s05f41,7630,Car,rifujin123,Derr,3,E8,nhe,co,T,[R-T12-01] xe van chở hàng trắng bị che ~84% phía sau SUV #7624 trên cam03 nhưng occluded=0 (K1 bỏ lọt) -> bật 1
+1,L2,s05f41,7631,Car,rifujin123,Derr,3,E8,nhe,co,K1,[R-T12-01] xe bị che >80% phía sau xe buýt #7629 trên cam06; bản T có occluded=1 nhưng K1 xuất về 0 -> bật lại 1
+1,L2,s05f41,7642,Cyclist,rifujin123,Derr,3,E6,chinh,co,K1,"[R-T12-02] hộp ma K1 đặt lên hàng cọc đỏ và rào chắn đảo giao thông tại (-11.67, -21.01) trượt khỏi người đi xe máy trên cam07 -> xóa"
 1,L3,s01f15,4591,Car,Derr,viewer1102,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường -0.35 m ở Side view -> hạ/nâng về z_đáy=-1.88 m
 1,L3,s01f51,4604,Pedestrian,Derr,viewer1102,2,E3,chinh,co,T,[R-T12-05] Pedestrian dài 1.16 m vượt Bảng 4.3 (±15%) -> thu về 0.78 m (cam03)
 1,L3,s01f51,4605,Cyclist,Derr,viewer1102,2,E8,nhe,co,T,[R-T12-01] vật bị che khuất 42% trên camera nhưng occluded=0 -> bật 1
