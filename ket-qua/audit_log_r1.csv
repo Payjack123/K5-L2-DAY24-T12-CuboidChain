@@ -1,0 +1,121 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L1,s01f08,4436,Car,quangts2531,rifujin123,2,E8,nhe,co,T,[R-T12-01] vật bị che khuất 35% trên camera nhưng occluded=0 -> bật 1
+1,L1,s01f08,4437,Car,quangts2531,rifujin123,2,E8,nhe,co,T,[R-T12-01] vật bị che khuất 33% trên camera nhưng occluded=0 -> bật 1
+1,L1,s01f08,4446,Car,quangts2531,rifujin123,2,E8,nhe,co,T,[R-T12-01] vật bị che khuất 49% trên camera nhưng occluded=0 -> bật 1
+1,L1,s01f08,4448,Car,quangts2531,rifujin123,2,E8,nhe,co,T,[R-T12-01] vật bị che khuất 54% trên camera nhưng occluded=0 -> bật 1
+1,L1,s01f08,4449,Cyclist,quangts2531,rifujin123,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường -0.44 m ở Side view -> hạ/nâng về z_đáy=-0.89 m
+1,L1,s02f55,4450,Car,quangts2531,rifujin123,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.35 m ở Side view -> hạ/nâng về z_đáy=-2.00 m
+1,L1,s02f55,4455,Car,quangts2531,rifujin123,2,E8,nhe,co,T,[R-T12-01] vật bị che khuất 47% trên camera nhưng occluded=0 -> bật 1
+1,L1,s02f55,4457,Cyclist,quangts2531,rifujin123,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường -0.37 m ở Side view -> hạ/nâng về z_đáy=-1.40 m
+1,L1,s03f54,4460,Car,quangts2531,rifujin123,2,E8,nhe,co,T,[R-T12-01] vật bị che khuất 32% trên camera nhưng occluded=0 -> bật 1
+1,L1,s03f54,4462,Car,quangts2531,rifujin123,2,E8,nhe,co,T,[R-T12-01] vật bị che khuất 44% trên camera nhưng occluded=0 -> bật 1
+1,L1,s03f54,4469,Car,quangts2531,rifujin123,2,E6,chinh,co,PL,"[R-T12-02] hộp ma trên bụi cây (22 điểm nền, cam05)"
+1,L1,s04f16,4473,Car,quangts2531,rifujin123,2,E8,nhe,co,T,[R-T12-01] vật bị che khuất 43% trên camera nhưng occluded=0 -> bật 1
+1,L1,s04f16,4488,Car,quangts2531,rifujin123,2,E4,chinh,co,T,[R-T12-06] người đi xe máy trắng bị gắn Car -> đổi Cyclist và chỉnh kích thước (cam09)
+1,L1,s04f16,4488,Car,quangts2531,rifujin123,2,E3,chinh,co,T,[R-T12-05] kích thước cũ 3.22x1.65x1.49 m lệch lớp Cyclist
+1,L1,s04f16,4488,Cyclist,quangts2531,rifujin123,2,E1,chinh,co,T,[R-T12-03] lệch hướng trục điểm LiDAR 86° ở Top view
+1,L1,s05f01,4503,Car,quangts2531,rifujin123,2,E8,nhe,co,T,[R-T12-01] vật bị che khuất 36% trên camera nhưng occluded=0 -> bật 1
+1,L1,s05f01,4509,Car,quangts2531,rifujin123,2,E8,nhe,co,T,[R-T12-01] vật bị che khuất 44% trên camera nhưng occluded=0 -> bật 1
+1,L1,s05f01,4512,Car,quangts2531,rifujin123,2,E8,nhe,co,T,[R-T12-01] vật bị che khuất 31% trên camera nhưng occluded=0 -> bật 1
+1,L1,s05f01,4513,Cyclist,quangts2531,rifujin123,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.39 m ở Side view -> hạ/nâng về z_đáy=-1.38 m
+1,L1,s05f01,4518,Car,quangts2531,rifujin123,2,E4,chinh,co,T,[R-T12-05] xe tải nặng xanh lá bị gắn Car -> đổi Truck (cam09)
+1,L1,s05f01,4518,Truck,quangts2531,rifujin123,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường -0.60 m ở Side view -> hạ/nâng về z_đáy=-1.72 m
+1,L1,s05f01,4518,Truck,quangts2531,rifujin123,2,E1,chinh,co,T,[R-T12-03] lệch hướng trục điểm LiDAR 88° ở Top view
+1,L1,s01f08,4437,Car,quangts2531,Derr,3,E2,chinh,co,K1,[R-T12-04] đáy lệch mặt đường +0.42 m ở Side view (K1 kéo nâng quá tay so với r1_L1_T)
+1,L1,s01f08,4440,Car,quangts2531,Derr,3,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.44 m ở Side view (K1 bỏ lọt)
+1,L1,s03f54,4464,Cyclist,quangts2531,Derr,3,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.43 m ở Side view (K1 bỏ lọt)
+1,L1,s05f01,4515,Car,quangts2531,Derr,3,E6,chinh,co,PL,[R-T12-02] hộp ma trên gốc cây và bụi rậm (cam01)
+1,L1,s05f01,4518,Truck,quangts2531,Derr,3,E7,chinh,co,T,"[R-T12-06] lệch tâm cụm điểm LiDAR (du=-0.08 m, dv=+0.45 m, K1 bỏ lọt)"
+1,L2,s01f12,4523,Car,rifujin123,Derr,2,E8,nhe,co,T,[R-T12-01] vật bị che khuất 45% trên camera nhưng occluded=0 -> bật 1
+1,L2,s01f12,4524,Car,rifujin123,Derr,2,E8,nhe,co,T,[R-T12-01] vật bị che khuất 41% trên camera nhưng occluded=0 -> bật 1
+1,L2,s01f12,4525,Car,rifujin123,Derr,2,E6,chinh,co,PL,"[R-T12-02] hộp ma trên dải bụi cây đỏ (97 điểm nền, cam05)"
+1,L2,s01f12,4527,Car,rifujin123,Derr,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường -0.34 m ở Side view -> hạ/nâng về z_đáy=-1.80 m
+1,L2,s02f35,4531,Car,rifujin123,Derr,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.39 m ở Side view -> hạ/nâng về z_đáy=-2.10 m
+1,L2,s02f35,4538,Car,rifujin123,Derr,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.41 m ở Side view -> hạ/nâng về z_đáy=-1.98 m
+1,L2,s02f35,4541,Car,rifujin123,Derr,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường -0.33 m ở Side view -> hạ/nâng về z_đáy=-1.72 m
+1,L2,s05f37,4571,Cyclist,rifujin123,Derr,2,E7,chinh,co,T,"[R-T12-06] lệch tâm cụm điểm LiDAR (du=+0.45 m, dv=-0.18 m) ở Top view"
+1,L2,s05f37,4573,Car,rifujin123,Derr,2,E7,chinh,co,T,"[R-T12-06] lệch tâm cụm điểm LiDAR (du=+0.17 m, dv=+0.45 m) ở Top view"
+1,L2,s05f37,4575,Car,rifujin123,Derr,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.43 m ở Side view -> hạ/nâng về z_đáy=-1.80 m
+1,L2,s05f41,4583,Car,rifujin123,Derr,2,E6,chinh,co,PL,[R-T12-02] hộp ma trên bụi cây bên phải (cam08)
+1,L2,s05f41,4586,Car,rifujin123,Derr,2,E1,nang,co,PL,[R-T12-03] van IVECO ngược đầu 180° (mũi tên chỉ về cửa hậu trên cam03)
+1,L2,s05f41,4586,Car,rifujin123,Derr,2,E4,chinh,co,T,[R-T12-05] van chở hàng IVECO xanh bị gắn Car -> đổi Truck (cam03)
+1,L2,s05f41,4586,Truck,rifujin123,Derr,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường -0.39 m ở Side view -> hạ/nâng về z_đáy=-1.80 m
+1,L2,s05f41,4831,Bus,rifujin123,Derr,2,E7,chinh,co,T,"[R-T12-06] lệch tâm cụm điểm LiDAR (du=-0.65 m, dv=-0.19 m) ở Top view"
+1,L2,s05f41,,Truck,rifujin123,Derr,2,E5,nang,co,T,[R-T12-02] bổ sung xe van chở hàng trắng cách 19.2 m thiếu hộp E5 nặng (cam03)
+1,L2,s01f12,4527,Car,rifujin123,viewer1102,3,E7,chinh,co,T,"[R-T12-06] lệch tâm cụm điểm LiDAR (du=+0.22 m, dv=-0.19 m, K1 bỏ lọt)"
+1,L2,s01f12,4529,Car,rifujin123,viewer1102,3,E6,chinh,co,PL,[R-T12-02] hộp ma trên bụi cây ven đường (cam09)
+1,L2,s02f35,4534,Car,rifujin123,viewer1102,3,E8,nhe,co,T,[R-T12-01] che khuất 28% trên camera nhưng occluded=0 (K1 bỏ lọt)
+1,L2,s02f35,4539,Car,rifujin123,viewer1102,3,E7,chinh,co,T,"[R-T12-06] lệch tâm cụm điểm LiDAR (du=-0.65 m, dv=-0.13 m, K1 bỏ lọt)"
+1,L2,s05f37,4572,Cyclist,rifujin123,viewer1102,3,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.30 m ở Side view (K1 bỏ lọt)
+1,L2,s05f37,4573,Car,rifujin123,viewer1102,3,E4,chinh,co,T,"[R-T12-05] xe tải vệ sinh sau hàng cây bị gắn Car -> đổi Truck, occluded=1 (cam05)"
+1,L2,s05f37,4573,Car,rifujin123,viewer1102,3,E3,chinh,co,T,[R-T12-05] kích thước cũ 3.00x1.55x1.52 m ngoài ngưỡng Truck
+1,L2,s05f37,4573,Truck,rifujin123,viewer1102,3,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường -0.66 m ở Side view (K1 bỏ lọt)
+1,L2,s05f37,4575,Car,rifujin123,viewer1102,3,E7,chinh,co,T,"[R-T12-06] lệch tâm cụm điểm LiDAR (du=-0.26 m, dv=+0.45 m, K1 bỏ lọt)"
+1,L3,s01f15,4591,Car,Derr,viewer1102,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường -0.35 m ở Side view -> hạ/nâng về z_đáy=-1.88 m
+1,L3,s01f51,4604,Pedestrian,Derr,viewer1102,2,E3,chinh,co,T,[R-T12-05] Pedestrian dài 1.16 m vượt Bảng 4.3 (±15%) -> thu về 0.78 m (cam03)
+1,L3,s01f51,4605,Cyclist,Derr,viewer1102,2,E8,nhe,co,T,[R-T12-01] vật bị che khuất 42% trên camera nhưng occluded=0 -> bật 1
+1,L3,s01f51,4607,Car,Derr,viewer1102,2,E1,nang,co,PL,[R-T12-03] sedan đen ngược đầu 180° so với đèn hậu đỏ trên cam03
+1,L3,s01f51,4611,Car,Derr,viewer1102,2,E8,nhe,co,T,[R-T12-01] vật bị che khuất 54% trên camera nhưng occluded=0 -> bật 1
+1,L3,s02f00,4612,Car,Derr,viewer1102,2,E6,chinh,co,PL,"[R-T12-02] hộp ma trên bụi cây xanh (313 điểm thấp, cam05)"
+1,L3,s02f52,4621,Car,Derr,viewer1102,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.38 m ở Side view -> hạ/nâng về z_đáy=-2.14 m
+1,L3,s02f52,4629,Car,Derr,viewer1102,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường -0.41 m ở Side view -> hạ/nâng về z_đáy=-1.75 m
+1,L3,s03f27,4634,Car,Derr,viewer1102,2,E7,chinh,co,T,"[R-T12-06] lệch tâm cụm điểm LiDAR (du=+0.01 m, dv=-0.45 m) ở Top view"
+1,L3,s04f50,4638,Car,Derr,viewer1102,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.42 m ở Side view -> hạ/nâng về z_đáy=-1.73 m
+1,L3,s01f15,4593,Car,Derr,PDManh23,3,E7,chinh,co,T,"[R-T12-06] lệch tâm cụm điểm LiDAR (du=+0.65 m, dv=+0.11 m, K1 bỏ lọt)"
+1,L3,s02f52,4620,Car,Derr,PDManh23,3,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.41 m ở Side view (K1 bỏ lọt)
+1,L3,s02f52,4624,Car,Derr,PDManh23,3,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.31 m ở Side view (K1 bỏ lọt)
+1,L3,s02f52,4626,Car,Derr,PDManh23,3,E6,chinh,co,PL,[R-T12-02] hộp ma trên thân cây và bồn hoa (cam09)
+1,L3,s03f27,4635,Car,Derr,PDManh23,3,E7,chinh,co,T,"[R-T12-06] lệch tâm cụm điểm LiDAR (du=+0.19 m, dv=+0.45 m, K1 bỏ lọt)"
+1,L3,s03f27,4636,Pedestrian,Derr,PDManh23,3,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.44 m ở Side view (K1 bỏ lọt)
+1,L4,s02f37,4665,Car,viewer1102,PDManh23,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.31 m ở Side view -> hạ/nâng về z_đáy=-1.87 m
+1,L4,s02f37,4666,Car,viewer1102,PDManh23,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.35 m ở Side view -> hạ/nâng về z_đáy=-1.75 m
+1,L4,s02f37,4666,Car,viewer1102,PDManh23,2,E7,chinh,co,T,"[R-T12-06] lệch tâm cụm điểm LiDAR (du=+0.65 m, dv=+0.18 m) ở Top view"
+1,L4,s02f37,4669,Car,viewer1102,PDManh23,2,E7,chinh,co,T,"[R-T12-06] lệch tâm cụm điểm LiDAR (du=+0.19 m, dv=-0.45 m) ở Top view"
+1,L4,s03f08,4678,Car,viewer1102,PDManh23,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.40 m ở Side view -> hạ/nâng về z_đáy=-1.95 m
+1,L4,s03f08,4682,Car,viewer1102,PDManh23,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.34 m ở Side view -> hạ/nâng về z_đáy=-1.87 m
+1,L4,s03f08,4685,Car,viewer1102,PDManh23,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.39 m ở Side view -> hạ/nâng về z_đáy=-1.70 m
+1,L4,s03f08,4686,Car,viewer1102,PDManh23,2,E6,chinh,co,PL,[R-T12-02] hộp ma trên bó vỉa và bụi cây (cam09)
+1,L4,s04f36,4700,Car,viewer1102,PDManh23,2,E8,nhe,co,T,[R-T12-01] vật bị che khuất 31% trên camera nhưng occluded=0 -> bật 1
+1,L4,s05f07,4711,Car,viewer1102,PDManh23,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.31 m ở Side view -> hạ/nâng về z_đáy=-1.75 m
+1,L4,s05f07,4718,Truck,viewer1102,PDManh23,2,E1,chinh,co,T,[R-T12-03] lệch hướng trục điểm LiDAR 78° ở Top view
+1,L4,s05f29,4730,Car,viewer1102,PDManh23,2,E8,nhe,co,T,[R-T12-01] vật bị che khuất 47% trên camera nhưng occluded=0 -> bật 1
+1,L4,s05f29,4735,Car,viewer1102,PDManh23,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường -0.33 m ở Side view -> hạ/nâng về z_đáy=-1.11 m
+1,L4,s05f29,4737,Car,viewer1102,PDManh23,2,E8,nhe,co,T,[R-T12-01] vật bị che khuất 38% trên camera nhưng occluded=0 -> bật 1
+1,L4,s03f08,,Truck,viewer1102,PDManh23,2,E5,nang,co,T,[R-T12-02] bổ sung xe van trắng cách 25.1 m thiếu hộp E5 nặng (cam09)
+1,L4,s02f25,4653,Car,viewer1102,quangts2531,3,E7,chinh,co,T,"[R-T12-06] lệch tâm cụm điểm LiDAR (du=+0.65 m, dv=+0.21 m, K1 bỏ lọt)"
+1,L4,s03f08,4684,Car,viewer1102,quangts2531,3,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường -0.33 m ở Side view (K1 bỏ lọt)
+1,L4,s05f07,4704,Car,viewer1102,quangts2531,3,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.45 m ở Side view (K1 bỏ lọt)
+1,L4,s05f07,4707,Car,viewer1102,quangts2531,3,E8,nhe,co,T,[R-T12-01] che khuất 22% trên camera nhưng occluded=0 (K1 bỏ lọt)
+1,L4,s05f07,4718,Truck,viewer1102,quangts2531,3,E7,chinh,co,T,"[R-T12-06] lệch tâm cụm điểm LiDAR (du=-0.65 m, dv=+0.45 m, K1 bỏ lọt)"
+1,L4,s04f36,,Truck,viewer1102,quangts2531,3,E5,nang,co,T,[R-T12-02] bổ sung xe tải ben xanh cách 26.7 m K1 bỏ lọt E5 nặng (cam03)
+1,L5,s01f25,4746,Car,PDManh23,quangts2531,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.42 m ở Side view -> hạ/nâng về z_đáy=-2.00 m
+1,L5,s01f25,4749,Car,PDManh23,quangts2531,2,E4,chinh,co,T,[R-T12-06] người đi xe máy cạnh sedan xanh bị gắn Car -> đổi Cyclist (cam06)
+1,L5,s01f25,4749,Cyclist,PDManh23,quangts2531,2,E8,nhe,co,T,[R-T12-01] vật bị che khuất 43% trên camera nhưng occluded=0 -> bật 1
+1,L5,s01f25,4753,Car,PDManh23,quangts2531,2,E7,chinh,co,T,"[R-T12-06] lệch tâm cụm điểm LiDAR (du=+0.23 m, dv=+0.45 m) ở Top view"
+1,L5,s01f25,4754,Car,PDManh23,quangts2531,2,E6,chinh,co,PL,[R-T12-02] hộp ma trên cột/dải phân cách gần xe trắng (cam01)
+1,L5,s01f25,4755,Car,PDManh23,quangts2531,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.45 m ở Side view -> hạ/nâng về z_đáy=-1.70 m
+1,L5,s01f28,4764,Car,PDManh23,quangts2531,2,E8,nhe,co,T,[R-T12-01] vật bị che khuất 38% trên camera nhưng occluded=0 -> bật 1
+1,L5,s01f28,4770,Car,PDManh23,quangts2531,2,E1,nang,co,PL,"[R-T12-03] xe tải thùng trắng ngược đầu 180° (cabin ở phía đối diện, cam06)"
+1,L5,s01f28,4770,Car,PDManh23,quangts2531,2,E4,chinh,co,T,[R-T12-05] xe tải thùng hở màu trắng bị gắn Car -> đổi Truck và mở rộng ôm cabin (cam06)
+1,L5,s01f28,4770,Truck,PDManh23,quangts2531,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường -0.45 m ở Side view -> hạ/nâng về z_đáy=-1.74 m
+1,L5,s01f28,4772,Car,PDManh23,quangts2531,2,E1,chinh,co,T,[R-T12-03] lệch hướng trục điểm LiDAR 85° ở Top view
+1,L5,s02f36,4777,Car,PDManh23,quangts2531,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.31 m ở Side view -> hạ/nâng về z_đáy=-2.02 m
+1,L5,s02f36,4781,Car,PDManh23,quangts2531,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.36 m ở Side view -> hạ/nâng về z_đáy=-1.78 m
+1,L5,s03f14,4784,Car,PDManh23,quangts2531,2,E8,nhe,co,T,[R-T12-01] vật bị che khuất 43% trên camera nhưng occluded=0 -> bật 1
+1,L5,s03f14,4787,Car,PDManh23,quangts2531,2,E1,nang,co,PL,[R-T12-03] Mercedes đen ngược đầu 180° so với đèn hậu trên cam03
+1,L5,s04f06,4807,Car,PDManh23,quangts2531,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.32 m ở Side view -> hạ/nâng về z_đáy=-1.77 m
+1,L5,s04f06,4810,Cyclist,PDManh23,quangts2531,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường -0.33 m ở Side view -> hạ/nâng về z_đáy=-2.29 m
+1,L5,s04f06,4810,Cyclist,PDManh23,quangts2531,2,E8,nhe,co,T,[R-T12-01] vật bị che khuất 38% trên camera nhưng occluded=0 -> bật 1
+1,L5,s04f06,4814,Car,PDManh23,quangts2531,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.35 m ở Side view -> hạ/nâng về z_đáy=-1.78 m
+1,L5,s04f06,4815,Car,PDManh23,quangts2531,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường -0.40 m ở Side view -> hạ/nâng về z_đáy=-0.06 m
+1,L5,s05f22,4825,Cyclist,PDManh23,quangts2531,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường -0.42 m ở Side view -> hạ/nâng về z_đáy=-1.82 m
+1,L5,s05f22,4826,Cyclist,PDManh23,quangts2531,2,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.36 m ở Side view -> hạ/nâng về z_đáy=-1.49 m
+1,L5,s05f22,4829,Car,PDManh23,quangts2531,2,E3,chinh,co,T,"[R-T12-05] Car dài 2.60 m quá ngắn do bị che -> nới về 4.35 m, occluded=1 (cam06)"
+1,L5,s05f22,4830,Car,PDManh23,quangts2531,2,E4,chinh,co,T,[R-T12-06] người đi xe tay ga đỏ bị gắn Car -> đổi Cyclist (cam01)
+1,L5,s05f22,4830,Cyclist,PDManh23,quangts2531,2,E1,chinh,co,T,[R-T12-03] lệch hướng trục điểm LiDAR 68° ở Top view
+1,L5,s01f25,4756,Car,PDManh23,rifujin123,3,E8,nhe,co,T,[R-T12-01] che khuất 23% trên camera nhưng occluded=0 (K1 bỏ lọt)
+1,L5,s01f28,4772,Car,PDManh23,rifujin123,3,E4,chinh,co,T,[R-T12-06] người chạy xe hai bánh ở ngã tư bị gắn Car -> đổi Cyclist (cam09)
+1,L5,s02f36,4778,Car,PDManh23,rifujin123,3,E8,nhe,co,T,[R-T12-01] che khuất 22% trên camera nhưng occluded=0 (K1 bỏ lọt)
+1,L5,s03f14,4786,Car,PDManh23,rifujin123,3,E8,nhe,co,T,[R-T12-01] che khuất 25% trên camera nhưng occluded=0 (K1 bỏ lọt)
+1,L5,s04f06,4812,Car,PDManh23,rifujin123,3,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.34 m ở Side view (K1 bỏ lọt)
+1,L5,s05f22,4823,Car,PDManh23,rifujin123,3,E1,nang,co,PL,[R-T12-03] sedan nâu ngược đầu 180° so với đèn hậu và biển sau trên cam03
