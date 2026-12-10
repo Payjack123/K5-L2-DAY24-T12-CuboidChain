@@ -2,6 +2,7 @@
 
 - **Mã nhóm:** T12
 - **Lớp:** K5-L2
+- **Họ tên và MSSV:** xem bảng thành viên trong [TEAM.md](TEAM.md).
 - **Đầu mối điều phối & phiên:** `rifujin123`
 - **SEED danh sách frame:** `2412` (rút ngẫu nhiên 30 frame duy nhất từ 300 frame `Data-VF/sequence_01..05/lidar/*.bin`, lưu tại `local/frames.txt`)
 - **SHA256 danh sách frame (`local/frames.txt`):** `752309af54462b2c366da16c1eda1fd8d130f048919aa95b4a0afefe15ab9177`

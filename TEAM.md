@@ -3,6 +3,16 @@
 - Mã nhóm: T12
 - Lớp: K5-L2
 
+## Thành viên
+
+| Bí danh trong hồ sơ | Họ và tên | MSSV |
+| --- | --- | --- |
+| quangts2531 | Nguyễn Viết Quang | 2A202603056 |
+| rifujin123 | Lê Tuấn Khôi | 2A202603024 |
+| Derr | Nguyễn Trường Giang | 2A202603073 |
+| PDManh23 (Payjack123) | Phạm Đức Manh | 2A202603079 |
+| viewer1102 (viewer) | Bùi Thị Trường | 2A202603136 |
+
 Dùng bí danh hoặc mã vai. Điền lịch theo từng vòng. T là tác giả, K1 và K2 là hai người kiểm khác nhau.
 
 | Phần việc | T | K1 vòng 1 | K2 vòng 1 | K1 vòng 2 | K2 vòng 2 |
