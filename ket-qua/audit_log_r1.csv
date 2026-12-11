@@ -160,3 +160,7 @@
 1,L5,s03f14,4786,Car,PDManh23,rifujin123,3,E8,nhe,co,T,[R-T12-01] che khuất 25% trên camera nhưng occluded=0 (K1 bỏ lọt)
 1,L5,s04f06,4812,Car,PDManh23,rifujin123,3,E2,chinh,co,T,[R-T12-04] đáy lệch mặt đường +0.34 m ở Side view (K1 bỏ lọt)
 1,L5,s05f22,4823,Car,PDManh23,rifujin123,3,E1,nang,co,PL,[R-T12-03] sedan nâu ngược đầu 180° so với đèn hậu và biển sau trên cam03
+1,L1,s03f54,,Bus,quangts2531,rifujin123,2,E5,nang,co,PL,"[R-T12-02] Thiếu xe thật, xác nhận bằng pointcloud và ảnh 2D; thêm hộp task 59 ID 4810; tâm cách 17,35 m. Nguồn PL ước tính từ snapshot r0."
+1,L1,s03f54,,Bus,quangts2531,rifujin123,2,E5,chinh,co,PL,"[R-T12-02] Thiếu xe thật, xác nhận bằng pointcloud và ảnh 2D; thêm hộp task 59 ID 4811; tâm cách 37,55 m. Nguồn PL ước tính từ snapshot r0."
+1,L1,s05f01,,Car,quangts2531,rifujin123,2,E5,nang,co,T,"[R-T12-02] Thiếu xe thật, pointcloud thấy một nửa xe; thêm hộp task 59 ID 4812; tâm cách 12,43 m. Nguồn T ước tính từ snapshot r0."
+1,L1,s05f01,,Car,quangts2531,rifujin123,2,E5,nang,co,T,"[R-T12-02] Thiếu xe thật, pointcloud thấy một nửa xe; thêm hộp task 59 ID 4813; tâm cách 15,89 m. Nguồn T ước tính từ hộp gần trong r0."
