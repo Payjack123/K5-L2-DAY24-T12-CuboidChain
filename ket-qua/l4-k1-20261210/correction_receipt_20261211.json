@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-11",
+  "task_id": 40,
+  "job_id": 43,
+  "source_box_id": "7277",
+  "previous_local_id": 6428,
+  "restored_local_id": 6435,
+  "frame": "s05f29",
+  "operation": "restore_source_geometry_pending_review",
+  "before": 86,
+  "after": 87,
+  "withdrawn_audit_code": "E6",
+  "reason": "Camera is occluded by vegetation while LiDAR has 218 points with a structured arc. Available evidence does not establish a ghost box. Restore the author geometry and class; await direct CVAT review.",
+  "all_other_shapes_unchanged": true,
+  "readback_verified": true,
+  "independent_human_signoff": false,
+  "raw_K1_sha256": "27630d6c5651b195207a56ccf97b24eaa4ec0246f8bf4db5cd60ffa9886d6aba",
+  "normalized_K1_sha256": "2b8847f7a80a6a4ac7efb115b4451adfd83e726dea1b11afdaa893689eba557d",
+  "audit_rows_after": 68,
+  "provisional_occlusion_rows": 53,
+  "pending_groups": 10
+}

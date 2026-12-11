@@ -4,3 +4,4 @@ s02f37,7213,E2,R_DAY,pending,"Gap 0.315 m sát ngưỡng, đường ít điểm 
 s02f37,7569,E2,R_DAY,not_confirmed_road_vs_sidewalk,"Hai người có cụm LiDAR riêng, xác nhận trên cam07. Người đứng trên vỉa hè cao hơn mặt đường khoảng 0.2 m; không dịch hộp theo percentile đường."
 s05f07,7258,E2,R_DAY,pending_bad_ground_estimate,"Ground -0.470 m nằm trên vùng cây, đường thật bị che; giữ MPV thật và z/h nguồn, chuyển L4-K1-07."
 s05f07,7266,E1,R_YAW_PCA,not_confirmed_front_face_PCA,"Cụm điểm tập trung trên mặt trước cabin ngang; cam09 xác nhận đầu xe -y. Giữ yaw, không xoay theo PCA mặt trước."
+s05f29,7277,E2,R_DAY,pending_vegetation_hides_road,"Đã rút E6 và khôi phục hộp nguồn. Ground percentile có thể nằm trên cây, không chứng minh đáy sai; camera bị che, cần đo mặt đường trực tiếp."

@@ -64,11 +64,14 @@
     "id_mapping_complete": true
   },
   "status": "AI_assisted_K1_saved_pending_independent_review",
-  "cuboids_after_K1": 86,
+  "cuboids_after_K1": 87,
   "source_T_preserved": true,
   "source_to_local_id_mapping": "id_map_T.csv",
   "normalized_K1_mapping": "id_map_K1.csv",
   "raw_export": "K1_raw_local_ids.csv",
   "independent_human_signoff": false,
-  "K2_completed": false
+  "K2_completed": false,
+  "last_rechecked": "2026-12-11",
+  "correction_receipt": "correction_receipt_20261211.json",
+  "withdrawn_E6_source_id": "7277"
 }

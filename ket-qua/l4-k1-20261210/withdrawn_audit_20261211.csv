@@ -1,0 +1,2 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L4,s05f29,7277,Car,viewer1102,PDManh23,2,E6,chinh,co,T,"Trợ lý AI theo yêu cầu PDManh23; chưa có xác nhận kiểm độc lập của người. CVAT local #6428. cam05/cam06/cam09: hộp ở x=7.12,y=5.35 m nằm trong dải cây phân cách; không có thân ô tô. Side chỉ có cụm thấp/cung quét, không phải vật Car. Phân biệt hộp 6426 xa hơn có cụm mặt bên dạng ô tô, được giữ."
